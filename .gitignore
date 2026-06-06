@@ -1,0 +1,11 @@
+.env
+node_modules/
+.expo/
+scripts/ss_*.png
+scripts/temp_voice.ogg
+dist*/
+.vercel
+.playwright-mcp/
+.claude/
+*.log
+.DS_Store
